@@ -6,5 +6,6 @@
     "lazygit": "jesseduffield/lazygit",
     "msedit": "microsoft/edit",
     "neovide": "neovide/neovide",
+    "nerdctl": "containerd/nerdctl",
     "superfile": "yorukot/superfile"
 }
