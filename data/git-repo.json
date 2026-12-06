@@ -1,4 +1,5 @@
 {
+    "buildkit": "moby/buildkit",
     "dufs": "sigoden/dufs",
     "frp": "fatedier/frp",
     "himalaya": "pimalaya/himalaya",
